@@ -9,7 +9,7 @@ client_socket = socket.socket(
     socket.AF_INET,
     socket.SOCK_STREAM
 )
- 
+
 try:
     # Connect to DNS server
     client_socket.connect((HOST, PORT))
@@ -34,3 +34,4 @@ except OSError as error:
 finally:
     # Close connection
     client_socket.close()
+

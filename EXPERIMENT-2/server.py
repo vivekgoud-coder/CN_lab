@@ -1,5 +1,4 @@
 import socket
-
 # Create a TCP socket
 server_socket = socket.socket(
     socket.AF_INET,
@@ -11,7 +10,7 @@ HOST = "127.0.0.1"
 PORT = 5000
 
 # Bind socket to address
-server_socket.bind((HOST, PORT))
+server_socket.bind((HOST,PORT))
 
 # Listen for client connections
 server_socket.listen(5)
